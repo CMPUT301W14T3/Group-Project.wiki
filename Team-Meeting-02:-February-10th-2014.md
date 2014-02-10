@@ -38,4 +38,3 @@ General notes:
 Decisions made this meeting:
 - App name will be TuneIn
 - Next meeting to be held Thursday Feb 13th 2014
-- 
