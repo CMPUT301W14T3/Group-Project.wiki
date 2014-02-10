@@ -33,8 +33,9 @@ General notes:
   - Time and date that code was cited
   - Short explanation of why the code was cited and how it was used in the project
 
-- 
+- whiteboard drawing of MVC overview
 
 Decisions made this meeting:
 - App name will be TuneIn
 - Next meeting to be held Thursday Feb 13th 2014
+- Individual team member roles
