@@ -29,6 +29,6 @@ General notes:
 - Project should have MVC structure from the onset
 
 Decisions made this meeting:
-- Less formal chatting via Facebook messaging
+- Less formal chatting to be done via Facebook messaging
 - Next meeting to be held Monday Feb 10th 2014
 - Everyone should read up on MVC and draft work flow for deliverables to brainstorm on Monday
