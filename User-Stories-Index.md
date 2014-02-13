@@ -13,6 +13,8 @@
 * [[3.1. Use Case: Create Top Level Comments]]
 
 [[4. As a user, I want to browse top level comments.]]
+* [[4.1. Use Case: Browse Top Level Comments from Beginning]]
+* [[4.2. Use Case: Browse Top Level Comments from Other Views]]
 
 [[5. As a user, I want to browse comment replies.]]
 
