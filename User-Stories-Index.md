@@ -24,6 +24,7 @@
 [[7. As a user, I want to attach a picture to my comment.]]
 
 [[8. As a user, I want to sort comments by pictures.]]
+* [[8.1. Sort Comments by Pictures]]
 
 [[9. As a user, I want to sort comments by date or some scoring system (data proximity).]] 
 
