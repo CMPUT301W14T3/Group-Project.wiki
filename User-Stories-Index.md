@@ -4,10 +4,12 @@
 * [[0.1. Use Case: Creating a Use Case]]
 
 [[1. As a user, I want to sort comments by proximity to me.]]
+* [[1.1. Use Case: Sort by Proximity]]
 
 [[2. As a user, I want to sort comments by proximity to another location.]]
 
 [[3. As a user, I want to make new top level comments (comments with no parents).]]
+* [[3.1. Use Case: Create Top Level Comments]]
 
 [[4. As a user, I want to browse top level comments.]]
 
