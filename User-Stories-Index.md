@@ -19,6 +19,7 @@
 [[5. As a user, I want to browse comment replies.]]
 
 [[6. As a user, I want to reply to comments.]]
+* [[6.1. Reply to comments]]
 
 [[7. As a user, I want to attach a picture to my comment.]]
 
