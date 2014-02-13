@@ -19,16 +19,18 @@
 [[5. As a user, I want to browse comment replies.]]
 
 [[6. As a user, I want to reply to comments.]]
-* [[6.1. Reply to comments]]
+* [[6.1. Use Case: Reply to comments]]
 
 [[7. As a user, I want to attach a picture to my comment.]]
 
 [[8. As a user, I want to sort comments by pictures.]]
-* [[8.1. Sort Comments by Pictures]]
+* [[8.1. Use Case: Sort Comments by Pictures]]
 
 [[9. As a user, I want to sort comments by date or some scoring system (data proximity).]] 
 
 [[10. As a user, I want comments that I read or comments that I've indicated I want to read, to be locally cached so I can read them when I am not on the internet.]]
+[[10.1. Use Case: Save Read or Marked Comments]]
+[[10.2. Use Case: Read Saved Comments When Offline]]
 
 [[11. As a user, I want to explicitly save some comments as favorites.]]
 
