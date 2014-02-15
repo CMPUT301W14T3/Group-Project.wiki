@@ -21,15 +21,15 @@
 * [[5.1. Use Case: Browse Comment Replies to Top Level Comment]]
   * This references Use Case [4.1.](https://github.com/CMPUT301W14T3/Group-Project/wiki/4.1.-Use-Case%3A-Browse-Top-Level-Comments-from-Beginning) and [4.2.](https://github.com/CMPUT301W14T3/Group-Project/wiki/4.2.-Use-Case%3A-Browse-Top-Level-Comments-from-Other-Views) 
 * [[5.2. Use Case: Browse Replies to a Reply]]
-  * This references Use Case [5.1.](https://github.com/CMPUT301W14T3/Group-Project/wiki/5.1.-Use-Case%3A-Browse-Comment-Replies-to-Top-Level-Comment)
+  * This references Use Case [[5.1. Use Case: Browse Comment Replies to Top Level Comment]]
 
 [[6. As a user, I want to reply to comments.]]
 * [[6.1. Use Case: Reply to comments]]
-  * This references Use Case [7.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/7.1.-Use-Case%3A-Attaching-a-Picture)
+  * This references Use Case [[7.1. Use Case: Attaching a Picture]]
 
 [[7. As a user, I want to attach a picture to my comment.]]
 * [[7.1. Use Case: Attaching a Picture]]
-  * This references Use Case [3.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/3.1.-Use-Case%3A-Create-Top-Level-Comments) and [6.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/6.1.-Use-Case%3A-Reply-to-comments)
+  * This references Use Case [[3.1. Use Case: Create Top Level Comments]] and [[6.1. Use Case: Reply to comments]]
 
 [[8. As a user, I want to sort comments by pictures.]]
 * [[8.1. Use Case: Sort Comments by Pictures]]
