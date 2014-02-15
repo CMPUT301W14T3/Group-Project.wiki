@@ -18,6 +18,7 @@
 
 [[5. As a user, I want to browse comment replies.]]
 * [[5.1. Use Case: Browse Comment Replies]]
+  * This references Use Case [4.1.](https://github.com/CMPUT301W14T3/Group-Project/wiki/4.1.-Use-Case%3A-Browse-Top-Level-Comments-from-Beginning) and [4.2.](https://github.com/CMPUT301W14T3/Group-Project/wiki/4.2.-Use-Case%3A-Browse-Top-Level-Comments-from-Other-Views) 
 
 [[6. As a user, I want to reply to comments.]]
 * [[6.1. Use Case: Reply to comments]]
