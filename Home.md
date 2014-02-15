@@ -4,6 +4,8 @@ Welcome to the Group-Project wiki!
 
 [[Glossary and Information Sources]]
 
+[[Release Planning]]
+
 [[Questions]]
 
 [[Team Meetings]]
