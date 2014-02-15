@@ -26,7 +26,7 @@
 * [[6.1. Use Case: Reply to comments]]
 
 [[7. As a user, I want to attach a picture to my comment.]]
-* [[6.1. Use Case: Reply to comments]]
+* [[7.1. Use Case: Attaching a Picture]]
 
 [[8. As a user, I want to sort comments by pictures.]]
 * [[8.1. Use Case: Sort Comments by Pictures]]
