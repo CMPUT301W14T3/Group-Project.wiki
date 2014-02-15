@@ -8,6 +8,7 @@ The first number is used for the number of the user story, the second number is 
 LOCATION - This will be replaced by the location pulled from accessing the device's GPS coordinates and given the corresponding location name (ie. HUB Mall, Quad, SUB, etc.)
 
 Lower Level Replies - Replies to a reply
+
 My Fav's - Topics which will be saved onto the device and accessible regardless of network connectivity.
 
 Topics - Discussions composed of an original top level post with or without comment replies.
