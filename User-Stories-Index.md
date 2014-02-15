@@ -11,7 +11,7 @@
 
 [[3. As a user, I want to make new top level comments (comments with no parents).]]
 * [[3.1. Use Case: Create Top Level Comments]]
-  * This references Use Case [7.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/7.1.-Use-Case%3A-Attaching-a-Picture)
+  * This references Use Case [[7.1. Use Case: Attaching a Picture]]
 
 [[4. As a user, I want to browse top level comments.]]
 * [[4.1. Use Case: Browse Top Level Comments from Beginning]]
