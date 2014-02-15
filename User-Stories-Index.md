@@ -63,7 +63,7 @@
 
 [[17. As a comment author, my geo location should be the default location of the comment I am authoring.]]
 
-Since this is just default location refer to [[3.1. Use Case: Create Top Level Comments]] or This references Use Case [[7.1. Use Case: Attaching a Picture]]
+Since this is just default location refer to [[3.1. Use Case: Create Top Level Comments]] or [[6.1. Use Case: Reply to comments]]
 
 [[18. As a comment author, I want to change the geo location of my comment.]]
 * [[18.1. Change Geo Location of Comment]]
