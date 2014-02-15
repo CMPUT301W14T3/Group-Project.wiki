@@ -69,6 +69,7 @@ Since this is just default location refer to [[3.1. Use Case: Create Top Level C
 * [[18.1. Change Geo Location of Comment]]
 
 [[19. As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments. ]]
+* [[19.1. Use Case: Updating content]]
 
 [[20. As a comment author, I set my username.]]
 * [[20.1. Set Username]]
