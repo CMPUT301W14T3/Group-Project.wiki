@@ -15,6 +15,27 @@ Topics - Discussions composed of an original top level post with or without comm
 
 Username - The user will type a name here by which they wish to see attach to each of their posts.
 
+#### Terms used in the Use Cases:
+
+Discussion Thread - A list of threads that contain top level comments.
+
+Comment - An object that contains text and an optional picture that is used to communicate with other people using the app. This can be a reply or top level comment(thread).
+
+Comment Author - This is a type of user that creates comments.
+
+Comment View - A view that someone using the app will see to look at comments.
+
+Reply - A comment that is replied to another comment that is a higher level.
+
+System - The app itself.
+
+Thread - A comment that contains reply comments.
+
+Top Level Comments - Comments that only have replies to them and is the highest level of comments contained in the discussion thread. Also called thread.
+
+User - This is the person that is currently using the app. Usually the person can be be doing anything on the app, form viewing to commenting.
+
+
 ### References:
 
 Helpful github wiki editting/formatting page: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
