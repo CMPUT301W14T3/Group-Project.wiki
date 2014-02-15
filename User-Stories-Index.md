@@ -21,7 +21,7 @@
 * [[5.1. Use Case: Browse Top Level Comment Replies]]
   * This references Use Case [[4.1. Use Case: Browse Top Level Comments from Beginning]] and [[4.2. Use Case: Browse Top Level Comments from Other Views]] 
 * [[5.2. Use Case: Browse Replies to a Reply]]
-  * This references Use Case [[5.1. Use Case: Browse Comment Top Level Comment Replies]]
+  * This references Use Case [[5.1. Use Case: Browse Top Level Comment Replies]]
 
 [[6. As a user, I want to reply to comments.]]
 * [[6.1. Use Case: Reply to comments]]
