@@ -43,6 +43,7 @@
 [[11. As a user, I want to explicitly save some comments as favorites.]]
 
 [[12. As a user, My favorites and their replies should always be available to me regardless of network connectivity.]]
+* [[12.1. Accessing Favorites Without Internet]]
 
 [[13. As a comment author, I want to edit my comment (because I don't have the grammars).]]
 
