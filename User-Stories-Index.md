@@ -24,7 +24,7 @@
 
 [[6. As a user, I want to reply to comments.]]
 * [[6.1. Use Case: Reply to comments]]
-  *This references Use Case [7.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/7.1.-Use-Case%3A-Attaching-a-Picture)
+  * This references Use Case [7.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/7.1.-Use-Case%3A-Attaching-a-Picture)
 
 [[7. As a user, I want to attach a picture to my comment.]]
 * [[7.1. Use Case: Attaching a Picture]]
