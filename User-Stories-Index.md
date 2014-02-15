@@ -76,3 +76,4 @@ Since this is just default location refer to [[3.1. Use Case: Create Top Level C
 * [[20.1. Set Username]]
 
 [[21. As a comment reader I see the commentor's username.]]
+Any comment user view will contain the comment's comentator
