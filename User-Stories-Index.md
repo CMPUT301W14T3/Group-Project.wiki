@@ -27,7 +27,7 @@
 
 [[7. As a user, I want to attach a picture to my comment.]]
 * [[7.1. Use Case: Attaching a Picture]]
-  * This references Use Case 3.1 and 6.1
+  * This references Use Case [3.1](https://github.com/CMPUT301W14T3/Group-Project/wiki/3.1.-Use-Case%3A-Create-Top-Level-Comments) and 6.1
 
 [[8. As a user, I want to sort comments by pictures.]]
 * [[8.1. Use Case: Sort Comments by Pictures]]
