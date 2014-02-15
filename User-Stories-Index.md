@@ -51,6 +51,7 @@
 * [[12.1. Accessing Favorites Without Internet]]
 
 [[13. As a comment author, I want to edit my comment (because I don't have the grammars).]]
+* [[13.1. Edit Comment]]
 
 [[14. As a comment author, if I have internet, I want my comments pushed and shared with all other users of the app immediately.]]
 * [[14.1. Push and Share Comments]]
