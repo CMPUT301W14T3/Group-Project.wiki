@@ -36,7 +36,7 @@
 
 [[9. As a user, I want to sort comments by date or some scoring system (data proximity).]] 
 * [[9.1. Use Case: Sort Comments by Date]]
-* [[9.2. Use Case: Sort Comments by Specified Location]]
+* [[9.2. Use Case: Sort Comments by Other Location]]
 
 [[10. As a user, I want comments that I read or comments that I've indicated I want to read, to be locally cached so I can read them when I am not on the internet.]]
 * [[10.1. Use Case: Save Read or Marked Comments]]
