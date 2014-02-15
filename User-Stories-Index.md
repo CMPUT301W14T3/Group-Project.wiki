@@ -48,17 +48,21 @@
 [[13. As a comment author, I want to edit my comment (because I don't have the grammars).]]
 
 [[14. As a comment author, if I have internet, I want my comments pushed and shared with all other users of the app immediately.]]
+* [[14.1. Push and Share Comments]]
 
 [[15. As a user, I want to see the latest greatest comments immediately.]]
 
 [[16. As a user, be default, I should see the most fresh comments.]]
+* [[16.1. See Most Recent Comments]]
 
 [[17. As a comment author, my geo location should be the default location of the comment I am authoring.]]
 
 [[18. As a comment author, I want to change the geo location of my comment.]]
+* [[18.1. Change Geo Location of Comment]]
 
 [[19. As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments. ]]
 
 [[20. As a comment author, I set my username.]]
+* [[20.1. Set Username]]
 
 [[21. As a comment reader I see the commentor's username.]]
