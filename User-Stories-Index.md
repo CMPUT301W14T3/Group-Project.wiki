@@ -44,6 +44,7 @@
 
 [[11. As a user, I want to explicitly save some comments as favorites.]]
 * [[11.1. Use Case: Set Favorite's Folder]]
+  * This references Use Case [[12.1. Accessing Favorites Without Internet]]
 * [[11.2. Use Case: Save Comment as Favorite]]
 
 [[12. As a user, My favorites and their replies should always be available to me regardless of network connectivity.]]
