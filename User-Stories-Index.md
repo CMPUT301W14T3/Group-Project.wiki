@@ -57,6 +57,7 @@
 * [[14.1. Push and Share Comments]]
 
 [[15. As a user, I want to see the latest greatest comments immediately.]]
+* [[15.1. Use Case: Latest and Greatest Comments]]
 
 [[16. As a user, be default, I should see the most fresh comments.]]
 * [[16.1. See Most Recent Comments]]
