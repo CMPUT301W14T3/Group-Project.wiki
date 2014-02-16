@@ -7,8 +7,6 @@ The first number is used for the number of the user story, the second number is 
 #### Terms used in the User Interface Mockups:
 LOCATION - This will be replaced by the location pulled from accessing the device's GPS coordinates and given the corresponding location name (ie. HUB Mall, Quad, SUB, etc.)
 
-Lower Level Replies - Replies to a reply
-
 My Fav's - Topics which will be saved onto the device and accessible regardless of network connectivity.
 
 Topics - Discussions composed of an original top level post with or without comment replies.
@@ -24,6 +22,10 @@ Comment - An object that contains text and an optional picture that is used to c
 Comment Author - This is a type of user that creates comments.
 
 Comment View - A view that someone using the app will see to look at comments.
+
+Greatest Comment - Comment with the most reply.
+
+Lower Level Replies - Replies to a reply
 
 Reply - A comment that is replied to another comment that is a higher level.
 
