@@ -21,13 +21,27 @@ Comment - An object that contains text and an optional picture that is used to c
 
 Comment Author - This is a type of user that creates comments.
 
+Comment Reader - A person that is reading a comment in one of the comment views.
+
 Comment View - A view that someone using the app will see to look at comments.
+
+Favorite - Something a user chooses to be particularly important. Such as a comment that they wish to save forever until they want to delete it.
 
 Greatest Comment - Comment with the most reply.
 
+Internet - connectivity to the web and how users can share comments with the use of WIFI or other networks.
+
+Local Cache - small temporary storage that the app uses to store things.
+
 Lower Level Replies - Replies to a reply
 
+Picture - A picture that is taken and attacked to a comment.
+
 Reply - A comment that is replied to another comment that is a higher level.
+
+Saved - Something a user wants to save temporarily. Such as a comment that they want to read later but not specifically save it.
+
+Sub Level - Going down one level, for example looking at a reply to a comment.
 
 System - The app itself.
 
@@ -37,6 +51,11 @@ Top Level Comments - Comments that only have replies to them and is the highest 
 
 User - This is the person that is currently using the app. Usually the person can be be doing anything on the app, form viewing to commenting.
 
+Username - the name that a user chooses to be associated as.
+
+View - A screen on the application.
+
+WIFI - a connection to a wireless network.
 
 ### References:
 
