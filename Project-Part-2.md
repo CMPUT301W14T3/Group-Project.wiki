@@ -71,4 +71,4 @@ Define any special terminology in the application domain (i.e., not programming 
  * Glossary and Information Sources (Excellent) 1/1
  * Tool Use of Git/Wiki/Issues (Good) 1/1
 
-![project-part-2-rubric.png]
+![project-part-2-rubric.png](project-part-2-rubric.png)
