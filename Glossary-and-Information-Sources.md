@@ -57,6 +57,11 @@ View - A screen on the application.
 
 WIFI - a connection to a wireless network.
 
-### References:
+#### References:
 
 Helpful github wiki editting/formatting page: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+
+
+#### Competitive and Related Products:
+
+[Reddit](http://www.reddit.com)
