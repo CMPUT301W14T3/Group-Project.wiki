@@ -65,3 +65,11 @@ Helpful github wiki editting/formatting page: https://github.com/adam-p/markdown
 #### Competitive and Related Products:
 
 [Reddit](http://www.reddit.com)
+
+[reddit is fun](https://play.google.com/store/apps/details?id=com.andrewshu.android.reddit)
+
+[Gabbaga](https://play.google.com/store/apps/details?id=com.gabagga.android)
+
+[GeoLocation](https://play.google.com/store/apps/details?id=com.exposure101.geolocation)
+
+[Geo Messages](https://play.google.com/store/apps/details?id=com.wiseguyapps.gpsmarker)
