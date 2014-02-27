@@ -61,6 +61,8 @@ WIFI - a connection to a wireless network.
 
 Helpful github wiki editting/formatting page: https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
+Git Ignore File: https://github.com/github/gitignore
+
 
 #### Competitive and Related Products:
 
