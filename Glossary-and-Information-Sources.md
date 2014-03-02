@@ -63,6 +63,8 @@ Helpful github wiki editting/formatting page: https://github.com/adam-p/markdown
 
 Git Ignore File: https://github.com/github/gitignore
 
+Android pop up dialog boxes: http://developer.android.com/guide/topics/ui/dialogs.html
+
 
 #### Competitive and Related Products:
 
