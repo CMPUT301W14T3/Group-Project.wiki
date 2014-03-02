@@ -65,6 +65,8 @@ Git Ignore File: https://github.com/github/gitignore
 
 Android pop up dialog boxes: http://developer.android.com/guide/topics/ui/dialogs.html
 
+Useful github fork repo page: https://help.github.com/articles/fork-a-repo
+
 
 #### Competitive and Related Products:
 
