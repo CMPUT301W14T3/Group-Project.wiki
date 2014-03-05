@@ -4,6 +4,8 @@ Welcome to the Group-Project wiki!
 
 [[Glossary and Information Sources]]
 
+[[UML Diagram]]
+
 [[Release Planning]]
 
 [[Questions]]
