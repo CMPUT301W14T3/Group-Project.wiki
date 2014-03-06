@@ -6,4 +6,7 @@ http://stackoverflow.com/questions/4279787/how-can-i-pass-values-between-a-dialo
 
 imageview/bitmap:  
 http://stackoverflow.com/questions/4715044/android-how-to-convert-whole-imageview-to-bitmap  
-http://stackoverflow.com/questions/3791607/how-can-i-check-if-a-view-is-visible-or-not-in-android  
+http://stackoverflow.com/questions/3791607/how-can-i-check-if-a-view-is-visible-or-not-in-android 
+
+expandable list view:  
+http://androidtrainningcenter.blogspot.in/2012/07/android-expandable-listview-simple.html 
