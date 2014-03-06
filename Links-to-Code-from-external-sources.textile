@@ -9,7 +9,8 @@ imageview/bitmap:
 [[http://stackoverflow.com/questions/3791607/how-can-i-check-if-a-view-is-visible-or-not-in-android]] 
 
 expandable list view:  
-[[http://androidtrainningcenter.blogspot.in/2012/07/android-expandable-listview-simple.html]] 
+[[http://androidtrainningcenter.blogspot.in/2012/07/android-expandable-listview-simple.html]]  
+[[http://www.dreamincode.net/forums/topic/270612-how-to-get-started-with-expandablelistview/]]
 
 Android pop up dialog boxes:  
 [[http://developer.android.com/guide/topics/ui/dialogs.html]]
