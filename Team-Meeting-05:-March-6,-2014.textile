@@ -1,0 +1,40 @@
+Leon not present.
+
+Alex:
+- Reviewed repo and issues, left feedback on Wiki
+
+- Going to give another review on Saturday
+
+- No blockers
+
+Jeremy:
+- Worked on UML Chart
+
+- Fix up UML Chart
+- JUnit test cases
+
+- Emulator issues blocking work progress
+
+Brandon:
+- Worked on UML Chart
+- Some XML Layouts
+
+- JUnit tests for existing code
+
+- Git issues blocking work progress
+
+Kevin:
+- Managed issue tracker
+- Top Comment code
+
+- Continue coding, comment existing code with Javadocs
+
+- No blockers
+
+Wayne:
+- Coding, worked on MainActivity
+
+- Write Javadocs
+- More coding and testing
+
+- No blockers
