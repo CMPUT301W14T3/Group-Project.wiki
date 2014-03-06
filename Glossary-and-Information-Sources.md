@@ -67,6 +67,8 @@ Android pop up dialog boxes: http://developer.android.com/guide/topics/ui/dialog
 
 Useful github fork repo page: https://help.github.com/articles/fork-a-repo
 
+Changing fonts: http://stackoverflow.com/questions/9327053/using-custom-font-in-android-textview-using-xml
+
 
 #### Competitive and Related Products:
 
