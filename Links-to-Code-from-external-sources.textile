@@ -10,3 +10,9 @@ http://stackoverflow.com/questions/3791607/how-can-i-check-if-a-view-is-visible-
 
 expandable list view:  
 http://androidtrainningcenter.blogspot.in/2012/07/android-expandable-listview-simple.html 
+
+Android pop up dialog boxes:  
+http://developer.android.com/guide/topics/ui/dialogs.html
+
+Changing fonts:  
+http://stackoverflow.com/questions/9327053/using-custom-font-in-android-textview-using-xml
