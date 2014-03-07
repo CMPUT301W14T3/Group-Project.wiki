@@ -13,10 +13,10 @@ Now that the remote is setup you can get changes from the original team repo to 
 git pull upstream master
 
 You can also add, commit, pull and push to your fork repo on github:  
-git add .
-git commit -a
-git pull origin master
-git push origin master
+git add .  
+git commit -a  
+git pull origin master  
+git push origin master  
 
 You can also push to the original team repo:  
 git push upstream master
