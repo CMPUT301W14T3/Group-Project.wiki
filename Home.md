@@ -1,5 +1,7 @@
 Welcome to the Group-Project wiki!
 
+[[How to use git in our project.]]
+
 [[User Stories Index]]
 
 [[Glossary and Information Sources]]
