@@ -3,6 +3,9 @@
 ##### Numbering of the user story: 
 The first number is used for the number of the user story, the second number is used for the number of the use case and the third number is used for the a step in the basic flow of the use case. An example would be 5.3.6, which would be user story number 5, use case number 3 and step 6 of the use case.
 
+#### Terms used in the App:
+
+User "Anonymous" - The name of a user that has not set their username, so they use a default name "Anonymous"
 
 #### Terms used in the User Interface Mockups:
 LOCATION - This will be replaced by the location pulled from accessing the device's GPS coordinates and given the corresponding location name (ie. HUB Mall, Quad, SUB, etc.)
