@@ -23,3 +23,11 @@
 #### test cases
  * WHERE ARE YOUR TESTS? You aren't required to do TDD (although I would like it!), but having no tests at all is not acceptable
 
+### March 8
+ * still most of the activity on your project is by kchow3
+ * javadoc is looking good
+ * instead of having TODOs in code, you should use the issue tracker
+ * not really much useful code in master - mostly auto-generated stuff it looks like.
+ * not much for me to review (hopefully you have lots of work done in your individual forks!!!). In general, my previous feedback stands
+
+
