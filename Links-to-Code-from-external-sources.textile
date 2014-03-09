@@ -17,3 +17,6 @@ Android pop up dialog boxes:
 
 Changing fonts:  
 [[http://stackoverflow.com/questions/9327053/using-custom-font-in-android-textview-using-xml]]
+
+Sorting with Elasticsearch:
+[[http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/search-request-sort.html]]
