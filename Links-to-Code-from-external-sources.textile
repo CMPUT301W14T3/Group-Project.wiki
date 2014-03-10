@@ -20,3 +20,6 @@ Changing fonts:
 
 Sorting with Elasticsearch:
 [[http://www.elasticsearch.org/guide/en/elasticsearch/reference/current/search-request-sort.html]]
+
+Android Unique ID:  
+[[http://stackoverflow.com/questions/2785485/is-there-a-unique-android-device-id]]
