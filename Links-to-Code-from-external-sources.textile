@@ -29,3 +29,6 @@ Dialog size:
 
 Intent in adapter:  
 [[http://stackoverflow.com/questions/15941732/start-intent-in-adapter]]
+
+Serializable:  
+[[http://stackoverflow.com/questions/2736389/how-to-pass-object-from-one-activity-to-another-in-android]]
