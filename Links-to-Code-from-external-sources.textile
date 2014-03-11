@@ -26,3 +26,6 @@ Android Unique ID:
 
 Dialog size:
 [[http://stackoverflow.com/questions/12878087/custom-layout-did-not-fit-in-dialog-window]]
+
+Intent in adapter:  
+[[http://stackoverflow.com/questions/15941732/start-intent-in-adapter]]
