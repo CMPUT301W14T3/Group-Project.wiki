@@ -23,3 +23,6 @@ Sorting with Elasticsearch:
 
 Android Unique ID:  
 [[http://stackoverflow.com/questions/2785485/is-there-a-unique-android-device-id]]
+
+Dialog size:
+[[http://stackoverflow.com/questions/12878087/custom-layout-did-not-fit-in-dialog-window]]
