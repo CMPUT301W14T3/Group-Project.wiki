@@ -7,15 +7,17 @@ Alex
 
 - No Blockers
 
---
 Jeremy
+--
 - Made major changes to the UML.
 
 - Clean up UML Chart, check issue tracker for tasks.
 
 - x86 is completely unusable on all personal platforms
---
+
+
 Brandon
+--
 - Changed Title Screen
 - Setup body for tests
 
@@ -23,8 +25,9 @@ Brandon
 - Pickup wherever we are in user stories
 
 - Need to know definite date for TA feedback
---
+
 Kevin
+--
 - Finished adding comment to classes
 - Added elastic search
 
@@ -32,8 +35,9 @@ Kevin
 - Write some tests
 
 - No Blockers
---
+
 Wayne
+--
 - Worked on Tests
 
 - Finish all needed tests
