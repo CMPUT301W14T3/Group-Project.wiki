@@ -35,3 +35,6 @@ Intent in adapter:
 
 Serializable:  
 [[http://stackoverflow.com/questions/2736389/how-to-pass-object-from-one-activity-to-another-in-android]]
+
+Elastic Search:  
+[[https://github.com/zjullion/PicPosterComplete]]
