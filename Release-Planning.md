@@ -32,3 +32,13 @@ The major user stories and use cases to be completed for part 2:
 * [[20.1. Set Username]]
 
 [[21. As a comment reader I see the commentor's username.]]
+
+### Project 2 Completed User Stories:  
+3.As a user, I want to make new top level comments (comments with no parents).  
+4.As a user, I want to browse top level comments.  
+5.As a user, I want to browse comment replies.  
+6.As a user, I want to reply to comments.  
+13.As a comment author, I want to edit my comment (because I don't have the grammars).  
+20.As a comment author, I set my username.  
+21.As a comment reader I see the commentor's username.  
+
