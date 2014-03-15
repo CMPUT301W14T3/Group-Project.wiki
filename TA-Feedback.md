@@ -2,7 +2,11 @@
 * you don't have much in your git repo/wiki/issue tracker yet - make sure to commit early and often
 * there are points for git use, so again - COMMIT YOUR STUFF having one big commit at the end is not good form
 * the sooner you push your things to github/your team repo, the sooner everyone can collaborate/build off your work
-* if you wanted, you could just put all the user stories on one page, but if you want to do separate pages that's okay
+* if you wanted, you could just put all the user stori * click handlers etc. are pretty heavy in terms of code.
+    * try creating the controllers in onCreate instead of making new ones in each handler
+    * elastich search calls should happen in controller or model, not in view
+	* click handlers should, essentially, just grab the related data from inputs etc. and get a controller to do everything
+es on one page, but if you want to do separate pages that's okay
 
 
 ### March 2
@@ -42,6 +46,9 @@ Reminder: these reviews are not in-depth like the marking will be. You are still
     * try creating the controllers in onCreate instead of making new ones in each handler
     * elastich search calls should happen in controller or model, not in view
 	* click handlers should, essentially, just grab the related data from inputs etc. and get a controller to do everything
+
+### OOD
+ * UML diagram is still very big and hard to read
 
 ### code documentation
   * in general, your javadoc seems to be pretty good.
