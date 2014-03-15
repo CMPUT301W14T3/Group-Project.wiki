@@ -31,3 +31,29 @@
  * not much for me to review (hopefully you have lots of work done in your individual forks!!!). In general, my previous feedback stands
 
 
+### March 15
+
+Reminder: these reviews are not in-depth like the marking will be. You are still responsible for making sure you meet all of project part 3 requirements.
+
+### Code Base
+
+ * You still have a bunch of unused interfaces that don't have to exist
+ * click handlers etc. are pretty heavy in terms of code.
+    * try creating the controllers in onCreate instead of making new ones in each handler
+    * elastich search calls should happen in controller or model, not in view
+	* click handlers should, essentially, just grab the related data from inputs etc. and get a controller to do everything
+
+### code documentation
+  * in general, your javadoc seems to be pretty good.
+
+### reuse statement
+ * make sure all instances of code reuse are documented, in tests or wherever! Even if you just looked at a stack overflow question, it should be linked in a comment.
+
+### test cases
+ * these do not seem super complete.
+ * the tests you do have don't seem very useful
+
+
+
+
+
