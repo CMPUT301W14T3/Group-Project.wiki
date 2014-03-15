@@ -42,3 +42,6 @@ Elastic Search:
 
 Android Unit and Integration testing:
 [[https://github.com/thecodepath/android_guides/wiki/Android-Unit-and-Integration-testing]]
+
+Android return activity intent:  
+[[http://stackoverflow.com/questions/10407159/android-how-to-manage-start-activity-for-result]]
