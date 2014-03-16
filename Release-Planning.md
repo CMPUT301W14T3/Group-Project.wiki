@@ -38,9 +38,12 @@ The major user stories and use cases to be completed for part 2:
 4.As a user, I want to browse top level comments.  
 5.As a user, I want to browse comment replies.  
 6.As a user, I want to reply to comments.  
-13.As a comment author, I want to edit my comment (because I don't have the grammars).
-17.As a comment author, my geo location should be the default location of the comment I am authoring.
+9.As a user, I want to sort comments by date or some scoring system (data proximity).  
+13.As a comment author, I want to edit my comment (because I don't have the grammars).  
+16.As a user, be default, I should see the most fresh comments.  
+17.As a comment author, my geo location should be the default location of the comment I am authoring.  
 18.As a comment author, I want to change the geo location of my comment.  
 20.As a comment author, I set my username.  
 21.As a comment reader I see the commentor's username.  
+
 
