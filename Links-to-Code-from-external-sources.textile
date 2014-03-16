@@ -45,3 +45,6 @@ Android Unit and Integration testing:
 
 Android return activity intent:  
 [[http://stackoverflow.com/questions/10407159/android-how-to-manage-start-activity-for-result]]
+
+Toast:  
+[[http://developer.android.com/guide/topics/ui/notifiers/toasts.html]]
