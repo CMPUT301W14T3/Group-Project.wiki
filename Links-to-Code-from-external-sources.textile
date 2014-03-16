@@ -48,3 +48,6 @@ Android return activity intent:
 
 Toast:  
 [[http://developer.android.com/guide/topics/ui/notifiers/toasts.html]]
+
+Android GPS:  
+[[http://stackoverflow.com/questions/3145089/what-is-the-simplest-and-most-robust-way-to-get-the-users-current-location-in-a?rq=1]]
