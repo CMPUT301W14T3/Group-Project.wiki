@@ -40,10 +40,42 @@ The major user stories and use cases to be completed for part 2:
 6.As a user, I want to reply to comments.  
 9.As a user, I want to sort comments by date or some scoring system (data proximity).  
 13.As a comment author, I want to edit my comment (because I don't have the grammars).  
+14.As a comment author, if I have internet, I want my comments pushed and shared with all other users of the app immediately.
 16.As a user, be default, I should see the most fresh comments.  
 17.As a comment author, my geo location should be the default location of the comment I am authoring.  
 18.As a comment author, I want to change the geo location of my comment.  
 20.As a comment author, I set my username.  
 21.As a comment reader I see the commentor's username.  
 
+### Project Part 3 planning for part 4:  
+1.As a user, I want to sort comments by proximity to me.
+* [[1.1. Use Case: Sort by Proximity]]
 
+2.As a user, I want to sort comments by proximity to another location.
+* [[2.1. Use Case: Sort Comments by Choosen Location]]
+
+7.As a user, I want to attach a picture to my comment.
+* [[7.1. Use Case: Attaching a Picture]]
+  * This references Use Case [[3.1. Use Case: Create Top Level Comments]] and [[6.1. Use Case: Reply to comments]]
+
+8.As a user, I want to sort comments by pictures.
+* [[8.1. Use Case: Sort Comments by Pictures]]
+
+10.As a user, I want comments that I read or comments that I've indicated I want to read, to be locally cached so I can read them when I am not on the internet.
+* [[10.1. Use Case: Save Read or Marked Comments]]
+* [[10.2. Use Case: Read Saved Comments When Offline]]
+
+11.As a user, I want to explicitly save some comments as favorites.
+* [[11.1. Use Case: Set Favorite's Folder]]
+  * This references Use Case [[12.1. Accessing Favorites With or Without Internet]]
+* [[11.2. Use Case: Save Comment as Favorite]]
+
+12.As a user, My favorites and their replies should always be available to me regardless of network connectivity.
+* [[12.1. Accessing Favorites With or Without Internet]]
+
+15.As a user, I want to see the latest greatest comments immediately.
+* [[15.1. Use Case: Latest and Greatest Comments]]
+
+19.As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments.
+* [[19.1. Use Case: Updating Content at Program Start]]
+* [[19.2. Use Case: Update Content]]
