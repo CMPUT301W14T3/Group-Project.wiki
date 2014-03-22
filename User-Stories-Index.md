@@ -80,3 +80,4 @@ Since this is just default location refer to [[3.1. Use Case: Create Top Level C
 * [[21.1. Use Case: See Commentor's Username]]
 
 22.As a author, I want to attach a profile to my username. This profile should have a profile picture and a biography and social media contact information.
+* [[22.1. Use Case: Attach Profile to Username]]
