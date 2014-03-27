@@ -14,8 +14,6 @@ Welcome to the Group-Project wiki!
 
 [[Links to Code from external sources]]
 
-[[Team Meetings]]
-
 [[TA Feedback]]
 
 [[Project Part 2]] feedback
