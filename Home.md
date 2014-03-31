@@ -10,6 +10,8 @@ Welcome to the Group-Project wiki!
 
 [[Release Planning]]
 
+[[Refactoring Documentation]]
+
 [[Questions]]
 
 [[Links to Code from external sources]]
