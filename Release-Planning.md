@@ -80,3 +80,12 @@ The major user stories and use cases to be completed for part 2:
 19.As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments.
 * [[19.1. Use Case: Updating Content at Program Start]]
 * [[19.2. Use Case: Update Content]]
+
+### Project 3 Completed User Stories:  
+7.As a user, I want to attach a picture to my comment.  
+8.As a user, I want to sort comments by pictures.  
+10.As a user, I want comments that I read or comments that I've indicated I want to read, to be locally cached so I can read them when I am not on the internet.  
+11.As a user, I want to explicitly save some comments as favorites.  
+12.As a user, My favorites and their replies should always be available to me regardless of network connectivity.  
+15.As a user, I want to see the latest greatest comments immediately.  
+19.As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments.  
