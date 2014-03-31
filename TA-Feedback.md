@@ -60,6 +60,17 @@ Reminder: these reviews are not in-depth like the marking will be. You are still
  * these do not seem super complete.
  * the tests you do have don't seem very useful
 
+## March 30
+
+ * don't comment code, delete it. Git will save the old stuff for you if you ever need it again (you probably won't)
+ * code is looking pretty good
+ * some code in activities (eg. MainActivity that shouldn't be there (like making unique id, changing preferences, etc.)
+ * at least one design pattern! :)
+ * need more tests!!
+ * still have commenter and user models? I think these could be consolidated (maybe just add save/load methods to commenter)
+ * looks like your documentation for the new user story is done :)
+ * looks like issues are being used well
+ * don't forget your refactorings!
 
 
 
