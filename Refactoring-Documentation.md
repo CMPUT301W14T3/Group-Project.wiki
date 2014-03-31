@@ -1,0 +1,2 @@
+Extracted an interface from the ElasticSearchResponse class. This refactoring was done so that we can use the extracted interface to test elastic search operations better by creating mock methods that we build ourselves and have control what is outputted. Using elastic search methods we build ourselves we will be able to check exactly what should be the result when using elastic search.  
+Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/0404e5ec94479655d25c6d78e7177a82c517de84
