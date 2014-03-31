@@ -51,3 +51,6 @@ Toast:
 
 Android GPS:  
 [[http://stackoverflow.com/questions/3145089/what-is-the-simplest-and-most-robust-way-to-get-the-users-current-location-in-a?rq=1]]
+
+Removing Title Bar:
+[[http://stackoverflow.com/questions/4396677/how-to-remove-the-space-for-showing-application-name]]
