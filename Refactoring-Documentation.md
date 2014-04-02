@@ -1,2 +1,6 @@
 Extracted an interface from the ElasticSearchResponse class. This refactoring was done so that we can use the extracted interface to test elastic search operations better by creating mock methods that we build ourselves and have control what is outputted. Using elastic search methods we build ourselves we will be able to check exactly what should be the result when using elastic search.  
 Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/0404e5ec94479655d25c6d78e7177a82c517de84
+
+
+Removed unneeded code that was responsible for sorting the topic comments. The refactoring was done so the code looked more clean and less cluttered by delegating the sorting responsibility to the elastic search operations class. Also in the elastic search operations class we removed the different get topics by different sort option and replaced it with one single method that will change the query based on sorting instead of 5 different methods for each sort option.  
+Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/9311ed848bda195e0f91ee78f3b6b1bfe7f23be0
