@@ -54,6 +54,3 @@ Android GPS:
 
 Removing Title Bar:
 [[http://stackoverflow.com/questions/9561178/remove-default-title-bar]]
-
-Avater image:  
-[[http://www.numbersclash.com/images/avatar.png]]
