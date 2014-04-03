@@ -72,6 +72,15 @@ Reminder: these reviews are not in-depth like the marking will be. You are still
  * looks like issues are being used well
  * don't forget your refactorings!
 
+### Practice Presentation Feedback
+ * get a bigger/faster AVD that will fill almost the whole screen
+ * more practice!
+ * try to avoid crashes ;)
+ * keep it professional
+ * one person talk, one person run the app
+ * have your data ready to show off the sorting stuff
+ * set up geolocation stuff with DDMS before presenting
+
 
 
 
