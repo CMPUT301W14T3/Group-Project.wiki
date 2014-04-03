@@ -4,3 +4,6 @@ Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/0404e5ec94479655d2
 
 Removed unneeded code that was responsible for sorting the topic comments. The refactoring was done so the code looked more clean and less cluttered by delegating the sorting responsibility to the elastic search operations class. Also in the elastic search operations class we removed the different get topics by different sort option and replaced it with one single method that will change the query based on sorting instead of 5 different methods for each sort option.  
 Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/9311ed848bda195e0f91ee78f3b6b1bfe7f23be0
+
+Removed the user model and put its repsonsibilities in the commenter model. The refactoring was done since both the user and commenter had almost identical responsibilities, so combining the responsibilites made the code look nicer and removed a unneeded duplicate object. Now the user controller modifies the commenter model instead of the user model and commenter now has methods to get current user name and id (repsonsibilities from user model).  
+Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/3b1b38ef6d76f80cb2160d30b65f263892699d45
