@@ -18,16 +18,16 @@ MainActivity: there are a lot of responsibilities on the main activity class tha
 TopicListActivity: creates a new class for one method  
 EditPageActivity: creates a new class for one method  
 CommentPageActivity: creates a new class for one method and makes code more complicated  
-ReplyViewAdapter: creates a new class which makes it more complicated
+ReplyViewAdapter: creates a new class which makes it more complicated  
 Comment: creates a new class for only date formatting.  
-CommentViewAdapter: creates a new class which makes it more complicated
-GeolocationController: creates a new class for one method
-FavoriteController: creates a new class for one method
-CacheController: creates a new class for one method
-Commenter: duplicates the commenter class as a similar class
-UserContoller: creates a new class for one line.
-CommentController: creates a new class for only couple lines of code.
-ThreadController: creates a new class for replacing a couple lines of code.
+CommentViewAdapter: creates a new class which makes it more complicated  
+GeolocationController: creates a new class for one method  
+FavoriteController: creates a new class for one method  
+CacheController: creates a new class for one method  
+Commenter: duplicates the commenter class as a similar class  
+UserContoller: creates a new class for one line.  
+CommentController: creates a new class for only couple lines of code.  
+ThreadController: creates a new class for replacing a couple lines of code.  
 
 ####Long Method:  
 #####NOT DONE:  
@@ -42,7 +42,7 @@ UserController createProfile(): Adds unneeded elastic search method.
 
 ####Feature Envy:  
 #####DONE:  
-collapseAll(): moved the method so that it fits better since the method is for collapsing that view adapter so the method associated with the replyviewadapter gets moved in the class.
+collapseAll(): moved the method so that it fits better since the method is for collapsing that view adapter so the method associated with the replyviewadapter gets moved in the class.  
 
 #####NOT DONE:  
 loadLoc(): moves view elements to the model  
@@ -54,4 +54,4 @@ inFav(): moves checking model to inside model
 saveProfileImg(), saveProfile(): moves saving model to inside model  
 addToFav(), removeFromFav(): moves favorite model to comment model  
 loadComment(): moves loading model to inside model  
-loadCommentReplies(): moves loading replies to inside model.
+loadCommentReplies(): moves loading replies to inside model.  
