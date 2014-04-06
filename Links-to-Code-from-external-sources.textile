@@ -56,4 +56,4 @@ Removing Title Bar:
 [[http://stackoverflow.com/questions/9561178/remove-default-title-bar]]
 
 Be Able to Access AlertDialog while testing;
-[[https://github.com/CMPUT301W14T3/Group-Project.wiki.git]]
+[[http://stackoverflow.com/questions/2306732/accessing-alertdialog-in-androidtestcase]]
