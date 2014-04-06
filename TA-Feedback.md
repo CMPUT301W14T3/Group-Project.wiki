@@ -81,6 +81,15 @@ Reminder: these reviews are not in-depth like the marking will be. You are still
  * have your data ready to show off the sorting stuff
  * set up geolocation stuff with DDMS before presenting
 
-
+### April 5
+ * this refactoring commit: [https://github.com/CMPUT301W14T3/Group-Project/commit/9311ed848bda195e0f91ee78f3b6b1bfe7f23be0](https://github.com/CMPUT301W14T3/Group-Project/commit/9311ed848bda195e0f91ee78f3b6b1bfe7f23be0) was a step in the right direction, but I really don't like using strings that way (for the sorting style) an Enum would be better.
+ * don't forget to run JDeodorant as part of your refactoring stuff (it mentions this on the assignment) you don't need to run all the refactorings, but you should document why you do or don't. I ran JDeodorant and at least some of the proposed changes look reasonable
+ * new user story documentation looks good
+ * current sequence diagram is bad, but we talked about it in the lab.
+ * looks like you haven't started the release planning?
+ * issue tracker usage seems to have gotten worse
+ * still missing a bunch of tests
+ * lots of the tests you have don't make any sense (eg. commentPageActivityTest.testOnCreate())
+ * some tests don't even have asserts?
 
 
