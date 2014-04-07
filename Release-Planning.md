@@ -33,7 +33,7 @@ The major user stories and use cases to be completed for part 2:
 
 [[21. As a comment reader I see the commentor's username.]]
 
-### Project 2 Completed User Stories:  
+### Project 3 Completed User Stories:  
 3.As a user, I want to make new top level comments (comments with no parents).  
 4.As a user, I want to browse top level comments.  
 5.As a user, I want to browse comment replies.  
@@ -81,7 +81,9 @@ The major user stories and use cases to be completed for part 2:
 * [[19.1. Use Case: Updating Content at Program Start]]
 * [[19.2. Use Case: Update Content]]
 
-### Project 3 Completed User Stories:  
+### Project 4 Completed User Stories:  
+1.As a user, I want to sort comments by proximity to me.  
+2.As a user, I want to sort comments by proximity to another location.  
 7.As a user, I want to attach a picture to my comment.  
 8.As a user, I want to sort comments by pictures.  
 10.As a user, I want comments that I read or comments that I've indicated I want to read, to be locally cached so I can read them when I am not on the internet.  
@@ -89,3 +91,12 @@ The major user stories and use cases to be completed for part 2:
 12.As a user, My favorites and their replies should always be available to me regardless of network connectivity.  
 15.As a user, I want to see the latest greatest comments immediately.  
 19.As a user, if my phone connects to the internet while this app is open it should load all the latest and greatest and most relevant comments.  
+22.As a author, I want to attach a profile to my username. This profile should have a profile picture and a biography and social media contact information.  
+
+###Project 4 Release Planning for future iterations:  
+Complete the other new requirments:  
+- As a comment reader, I want to map a thread, by showing a map with all of the comments in that thread plotted on the map.  
+- As a comment reader, I want to follow other commentors. That is I want to see everything that the followed commentor writes.  
+- As a comment reader, I want to attach tags to comments. I also want to search by tags.  
+Release final product to market.  
+Make any enhancments to the app.
