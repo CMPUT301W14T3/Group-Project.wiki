@@ -13,6 +13,7 @@ Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/3b1b38ef6d76f80cb2
 ####God Class:  
 #####DONE:  
 MainActivity: there are a lot of responsibilities on the main activity class that should not really be there so a new class was created as a controller for the main activity and reduced the amount of code in the main activity.  
+Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/1855c2a6a86432fae7e6b62f81144348ae8f1b10
 
 #####NOT DONE:  
 TopicListActivity: creates a new class for one method  
@@ -43,6 +44,7 @@ UserController createProfile(): Adds unneeded elastic search method.
 ####Feature Envy:  
 #####DONE:  
 collapseAll(): moved the method so that it fits better since the method is for collapsing that view adapter so the method associated with the replyviewadapter gets moved in the class.  
+Commit: https://github.com/CMPUT301W14T3/Group-Project/commit/b467640ca62803add4f946b3495fa4ef94c2a463
 
 #####NOT DONE:  
 loadLoc(): moves view elements to the model  
