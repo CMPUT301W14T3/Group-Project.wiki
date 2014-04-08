@@ -1,5 +1,7 @@
 Welcome to the Group-Project wiki!
 
+[[Promotional Video]]
+
 [[How to use git in our project.]]
 
 [[User Stories Index]]
